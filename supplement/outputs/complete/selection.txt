@@ -1,0 +1,30 @@
+A  gain of the frozen branches over the smooth curve and over the constant-weight fit
+   main sample            P_orb  6- 9 d  n  376   +55.7 +- 8.1   +41.3 +- 8.6
+   main sample            P_orb  9-13 d  n  784   +77.9 +- 12.7   +63.3 +- 13.5
+   main sample            P_orb 13-20 d  n  907   +12.6 +- 13.1   +36.3 +- 14.2
+   main sample            P_orb  6-13 d  n 1160   +133.6 +- 15.1   +104.6 +- 16.0
+   new stars, first set   P_orb  6- 9 d  n   75   +11.0 +- 3.3   +13.7 +- 3.6
+   new stars, first set   P_orb  9-13 d  n  128   +10.4 +- 5.1   +8.3 +- 5.5
+   new stars, first set   P_orb 13-20 d  n  151   +18.7 +- 5.3   +21.8 +- 5.2
+   new stars, first set   P_orb  6-13 d  n  203   +21.4 +- 6.1   +22.0 +- 6.6
+   new stars, second set  P_orb  6- 9 d  n   65   +8.1 +- 2.6   +2.8 +- 3.3
+   new stars, second set  P_orb  9-13 d  n  103   +11.6 +- 4.2   +6.5 +- 4.5
+   new stars, second set  P_orb 13-20 d  n   83   +3.4 +- 3.5   +6.5 +- 3.1
+   new stars, second set  P_orb  6-13 d  n  168   +19.7 +- 5.0   +9.3 +- 5.6
+B  Mantel-Haenszel odds ratio
+   main sample            group 2 against 1, e 0.30-0.42 against 0.18-0.30   odds ratio 12.66   stars that contribute 473
+   main sample            group 3 against 2, e 0.42-0.62 against 0.30-0.42   odds ratio 11.61   stars that contribute 203
+   new stars, first set   group 2 against 1, e 0.30-0.42 against 0.18-0.30   odds ratio infinite   stars that contribute 21
+   new stars, first set   group 3 against 2, e 0.42-0.62 against 0.30-0.42   odds ratio 7.60   stars that contribute 22
+   new stars, second set  group 2 against 1, e 0.30-0.42 against 0.18-0.30   odds ratio 9.33   stars that contribute 22
+   new stars, second set  group 3 against 2, e 0.42-0.62 against 0.30-0.42   odds ratio 1.00   stars that contribute 10
+C  weights by measured recovery
+   main sample            n 1992   unweighted +143.3, +143.5   weighted +97.6, +122.2   recovery at e 0.18-0.30 / 0.42-0.62: P 6-9 d 0.62 / 0.49, 13-20 d 0.20 / 0.47
+   new stars, first set   n  354   unweighted +40.1, +43.9   weighted +39.3, +42.5   recovery at e 0.18-0.30 / 0.42-0.62: P 6-9 d 0.31 / 0.26, 13-20 d 0.06 / 0.18
+   new stars, second set  n  251   unweighted +23.2, +15.8   weighted +13.3, +14.6   recovery at e 0.18-0.30 / 0.42-0.62: P 6-9 d 0.20 / 0.18, 13-20 d 0.05 / 0.15
+D  stress test
+   recovered for P_rot < 5, 5-9, 9-13, > 13 d: 21/24, 70/89, 40/58, 41/164
+   recovered for P_rot < 5, 5-9, 9-13, > 13 d: 6/21, 45/69, 24/40, 2/17
+   gain of shares that change with e over shares that do not
+   equal recovery:             main sample +233.6 +- 21.8   new stars, first set +56.8 +- 7.2   new stars, second set +5.6 +- 7.2
+   recovery falling with P_rot: main sample +219.2 +- 20.9   new stars, first set +58.7 +- 7.1   new stars, second set +18.5 +- 7.0

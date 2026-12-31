@@ -1,0 +1,36 @@
+1 checks set before the periods of the first set were extracted, 354 in the box
+  L - S  +37.6 +-  8.8   P - S  +44.5 +-  8.6   P - L   +6.9 +-  7.4
+  on the groups 186, between them 64, density ratio 3.41
+  first addendum: highest minus lowest stable spin   +6.8 +-  4.3
+  second addendum: P (enhancement centred at -1/3 of the spin) minus L   +7.7 +-  6.4
+  second addendum: maximum of the profile of that position, parabola through 0.30, 0.32, 0.34: 0.3185 +- 0.0081 (nominal), 1.84 of these from 1/3
+  the pair of the first set on the second set, afterwards: P - L   -8.6 +-  4.8
+2 the 58 systems with orbits not from Gaia, normalised gains
+  all                      n 58   L - S   +4.3 +-  3.2   P - S   +5.8 +-  3.3   B - S   +7.2 +-  2.8   B - C   +0.2 +-  3.6
+  temperature known        n 36   L - S   +7.8 +-  2.5   P - S   +8.1 +-  2.5   B - S   +8.8 +-  2.1   B - C   +5.2 +-  2.5
+  temperature unknown      n 22   L - S   -3.5 +-  1.5   P - S   -2.4 +-  1.8   B - S   -1.6 +-  1.4   B - C   -5.1 +-  2.2
+  orbits from velocities   n 27   L - S   -0.6 +-  2.1   P - S   -0.3 +-  2.2   B - S   -0.5 +-  1.5   B - C   -2.3 +-  2.3
+  orbits from eclipses     n 31   L - S   +4.9 +-  2.3   P - S   +6.1 +-  2.3   B - S   +7.6 +-  2.1   B - C   +2.4 +-  2.7
+  published periods        n 18   L - S   +3.2 +-  1.7   P - S   +3.2 +-  1.7   B - S   +3.1 +-  1.6   B - C   +3.0 +-  2.1
+  our periods              n 40   L - S   +1.1 +-  2.7   P - S   +2.6 +-  2.8   B - S   +4.1 +-  2.3   B - C   -2.8 +-  2.8
+  secondary list: 27 Gaia orbits with periods from other surveys, 20 in the box   L - S   +4.9 +-  1.9   P - S   +1.8 +-  1.8
+  ratios seen before the checks were set: 31 from the table of doi:10.5281/zenodo.25397634, 28 from the first 307 stars with periods of Gaia, together 56 of the first set
+3 the friction model of the second addendum (8 numbers) against the model of the paper (B, 14 numbers) and the smooth curve; computed after all samples had been scored
+  main sample                n 2067   P - B  +33.9 +- 11.1   P - S +180.0 +- 21.7   on finer grids P - B  +28.6 +- 10.8
+  new stars, first set       n  354   P - B   +5.6 +-  4.6   P - S  +45.7 +-  8.7   on finer grids P - B   +5.6 +-  4.6
+  new stars, second set      n  251   P - B   -1.7 +-  2.7   P - S  +21.5 +-  7.0   on finer grids P - B   -1.1 +-  2.6
+  orbits not from Gaia       n   58   P - B   +2.1 +-  1.5   P - S   +9.3 +-  3.1   on finer grids P - B   +2.6 +-  1.4
+  Kepler eclipsing binaries  n   63   P - B   +3.4 +-  2.6   P - S  +10.8 +-  3.0   on finer grids P - B   +3.0 +-  2.5
+  main sample, centre left free adds 0.34 to ln L of P (9 numbers)
+4 counts
+  TESS eclipses, Hobson-Ritz et al.              n 65   on 18, between 5, density ratio 4.22
+    without the three in the main survey match   n 62   on 16, between 5, density ratio 3.75
+    with 0.6 < R < 4                             n 62   on 18, between 5, density ratio 4.22
+    with a proxy of at least 0.18                n 35   on  6, between 4, density ratio 1.76
+  SB9 with periods of the TESS survey            n 24   on  7, between 4, density ratio 2.05
+    not in the search half                       n 16   on  4, between 3, density ratio 1.56
+  Gaia's own periods, 3 of 24 parts              n  307   on  47, between  50, density ratio 1.10   within 10 % of TESS 25 of 136
+    all parts, orbits first received             n 2550   on 354, between 362, density ratio 1.15   within 10 % of TESS 213 of 1124
+    with the missing orbits                      n 2581   on 361, between 367, density ratio 1.15   within 10 % of TESS 219 of 1142
+  first  set: sought 2380, no light curve 68, unusable 13, measured 2299, accepted 370, in the box 354; in the table of doi:10.5281/zenodo.25397634 31
+  second set: sought 2040, no light curve 63, unusable 17, measured 1960, accepted 271, in the box 251; in the table of doi:10.5281/zenodo.25397634 0

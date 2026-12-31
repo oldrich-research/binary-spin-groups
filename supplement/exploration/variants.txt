@@ -1,0 +1,10 @@
+# output of 5_variants.py, one line per variant
+highest odd       lnL look 146.5 aside 127.3 both 265.8 | look fit scored on aside 130.1, aside fit on look 136.9 | both: B 137.9 y0 0.290 g 0.210 spread 0.72
+highest rest      lnL look 133.3 aside 121.4 both 249.8 | look fit scored on aside 121.6, aside fit on look 131.8 | both: B 23504330607.4 y0 0.950 g 0.434 spread 0.00
+highest rest-shift lnL look 131.0 aside 138.5 both 264.3 | look fit scored on aside 117.2, aside fit on look 138.4 | both: B 147678147.2 y0 0.817 g 0.134 spread 0.15
+highest spin      lnL look 254.3 aside 256.1 both 509.0 | look fit scored on aside 253.0, aside fit on look 251.2 | both: B 41.3 y0 0.335 g 0.094 spread 0.97
+highest time      lnL look 220.4 aside 239.7 both 451.4 | look fit scored on aside 231.6, aside fit on look 210.7 | both: B 39.9 y0 0.467 g 0.160 spread 1.07
+odd       lnL look 228.1 aside 232.1 both 455.6 | look fit scored on aside 217.5, aside fit on look 216.7 | both: B 36.2 y0 0.247 g 0.047 spread 1.19
+rest      lnL look 155.8 aside 153.8 both 299.0 | look fit scored on aside 135.5, aside fit on look 158.0 | both: B 407.4 y0 0.211 g 0.046 spread 1.58
+rest-shift lnL look 221.4 aside 218.6 both 433.9 | look fit scored on aside 216.7, aside fit on look 212.7 | both: B 1345.0 y0 1.087 g 0.016 spread 1.04
+time      lnL look 233.7 aside 236.3 both 472.9 | look fit scored on aside 235.6, aside fit on look 210.4 | both: B 18.1 y0 0.357 g 0.227 spread 1.10

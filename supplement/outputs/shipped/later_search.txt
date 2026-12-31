@@ -1,0 +1,8 @@
+first fits (branches.json)             lnL of the main sample: branches 474.74, constant 333.82, smooth 328.58
+best of the later search               lnL of the main sample: branches 474.74, constant 359.23, smooth 328.59
+random starts of the later search, each description: 1600
+first fits                             branches - constant main sample +140.9 +- 21.4   second set +15.8 +- 6.4
+best of the later search               branches - constant main sample +115.5 +- 19.9   second set +16.0 +- 5.6
+first fits                             branches - smooth   main sample +146.2 +- 20.1   second set +23.2 +- 6.1
+best of the later search               branches - smooth   main sample +146.1 +- 20.4   second set +22.2 +- 6.2
+constant weights from another search   branches - constant main sample +126.6 +- 20.4   second set +19.0 +- 6.0

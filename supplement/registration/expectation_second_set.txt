@@ -1,0 +1,6 @@
+n 120, truth branches  branches-smooth +5.2 +- 3.7   branches-constant +4.8 +- 3.6
+n 120, truth constant  branches-smooth -6.6 +- 4.1   branches-constant -9.9 +- 4.1
+n 120, truth smooth    branches-smooth -7.6 +- 4.6   branches-constant -5.7 +- 4.8
+n 250, truth branches  branches-smooth +13.8 +- 5.6   branches-constant +12.6 +- 6.4
+n 250, truth constant  branches-smooth -12.6 +- 6.0   branches-constant -20.4 +- 5.9
+n 250, truth smooth    branches-smooth -15.9 +- 6.4   branches-constant -12.9 +- 5.9

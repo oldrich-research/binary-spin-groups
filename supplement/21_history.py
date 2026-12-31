@@ -1,0 +1,50 @@
+"""Numbers of Tables S1 and S2 (README.md) that no other program prints: outcomes of checks set beforehand on earlier forms of the model, counts at each stage, and the comparison with the earlier friction model.  Nothing is fitted.
+Letters: S smooth curve, L three constant heights ('ladder'), P tidal friction ('peak': response y [1 + B/(1 + ((y + y0)/g)^2)], y = forcing frequency over spin, spinladder.py), B variable-weight branches, C constant-weight branches.
+Parameters: frozen.json (set before the test on orbits not from Gaia), exploration/frozen_highest.json (first addendum), exploration/frozen_third.json (second addendum), branches.json (before the second set)."""
+import json
+import numpy as np
+import spinladder as S, branches as B, tables as T
+F0, F3, FH, BR = json.load(open('frozen.json')), json.load(open('exploration/frozen_third.json')), json.load(open('exploration/frozen_highest.json')), {k[:-5]: v['q'] for k, v in json.load(open('branches.json')).items() if k.endswith(' both')}
+ON, OFF = ((1.02, 1.14), (1.52, 1.72), (2.18, 2.38)), ((1.18, 1.46), (1.78, 2.10)); W = lambda a: sum(np.log(q / p) for p, q in a)
+cnt = lambda R: tuple(sum(int(((R > p) & (R < q)).sum()) for p, q in w) for w in (ON, OFF)); ratio = lambda c: c[0] / W(ON) / (c[1] / W(OFF)); fm = lambda d: '%+6.1f +- %4.1f' % (d.sum(), d.std() * len(d) ** .5)
+def yr(t): return t['e'], np.log(t['P_orb_d'] / t['P_rot_d'])
+def box(t): e, y = yr(t); return t[S.window(e, y)]
+def fine(q, e, y, below, nB=81, ne=15, step=.0025, nx=3000, se=.022):     # the friction density on finer grids; linear interpolation in e instead of the nearest grid point
+    p = np.exp(np.asarray(q[:4], float)); w, W_, b, f, g = S.tail(np.asarray(q[4:], float)); z, v = np.polynomial.hermite_e.hermegauss(nB); v = v / v.sum(); s, u = np.polynomial.hermite_e.hermegauss(ne); u = u / u.sum(); E = np.arange(.14, .67, step); L = np.linspace(np.log(.93), np.log(4.2), nx); Y = S.J[:, None] / np.exp(L)[None] - 2; H = np.array([S.hansen2(x) for x in E]); T0, T1 = H @ Y, H @ (Y / (1 + ((Y + p[1]) / p[2]) ** 2)); R = np.empty((len(E), nB)); n = np.arange(len(E))
+    for i, x in enumerate(z): t = T0 + p[0] * np.exp(p[3] * x) * T1; c = (t[:, :-1] > 0) & (t[:, 1:] <= 0); k = c.argmax(1) if below else c.shape[1] - 1 - c[:, ::-1].argmax(1); r = L[k] + (L[1] - L[0]) * t[n, k] / (t[n, k] - t[n, k + 1]); r[~c.any(1)] = L[-1]; R[:, i] = r
+    a = d = 0
+    for x, ws in zip(s, u): q_ = np.clip((np.clip(e + x * se, E[0], E[-1] - 1e-6) - E[0]) / step, 0, len(E) - 1.001); i = q_.astype(int); h = (q_ - i)[:, None]; l = R[i] * (1 - h) + R[i + 1] * h; m = l @ v; a = a + ws * (f * S.core(y[:, None] - l, w) @ v + (1 - f) * S.wide(y - m - b, W_)); d = d + ws * (f * S.box(S.CDF4, l, w) @ v + (1 - f) * S.box(S.norm.cdf, m + b, W_))
+    return ((1 - g) * a + g / (S.Y1 - S.Y0)) / ((1 - g) * d + g)
+def P(q, e, y, below=False, x=None, f=None):                             # ln density of the friction model; x: additional error of e, averaged with three points as for the other models
+    g = f or (lambda e: S.peak(np.asarray(q, float), e, y, below=below)); return np.log(g(e) if x is None else sum(v * g(np.clip(e + s * x, .1, .68)) for s, v in ((-1.732, 1 / 6), (0, 2 / 3), (1.732, 1 / 6))))
+def L(q, e, y, x=None): return np.log(S.ladder(np.asarray(q, float), e, y) if x is None else sum(v * S.ladder(np.asarray(q, float), np.clip(e + s * x, .1, .68), y) for s, v in ((-1.732, 1 / 6), (0, 2 / 3), (1.732, 1 / 6))))
+if __name__ == '__main__':
+    main, one, two = box(S.table('stars.tsv')), box(S.table('fourth_sample.tsv')), box(S.table('fifth_sample.tsv')); x5 = np.sqrt(np.maximum(two['e_err'] ** 2 - .022 ** 2, 0)); X = [('main sample', main, None), ('new stars, first set', one, None), ('new stars, second set', two, x5)]
+    print('1 checks set before the periods of the first set were extracted, %d in the box' % len(one)); e, y = yr(one); l, s, p = S.lnl('ladder', F0['ladder'], e, y), S.lnl('smooth', F0['smooth'], e, y), P(F0['peak'], e, y, True)
+    print('  L - S %s   P - S %s   P - L %s' % (fm(l - s), fm(p - s), fm(p - l))); c = cnt(np.exp(y)); print('  on the groups %d, between them %d, density ratio %.2f' % (*c, ratio(c)))
+    print('  first addendum: highest minus lowest stable spin %s' % fm(P(FH, e, y) - p)); t3 = P(F3['third'], e, y); print('  second addendum: P (enhancement centred at -1/3 of the spin) minus L %s' % fm(t3 - L(F3['ladder'], e, y)))
+    g = np.array([.30, .32, .34]); v = np.array([P([F3['third'][0], np.log(a)] + F3['third'][2:], e, y).sum() for a in g]); k = np.polyfit(g, v, 2); m, sd = -k[1] / 2 / k[0], (-.5 / k[0]) ** .5; print('  second addendum: maximum of the profile of that position, parabola through 0.30, 0.32, 0.34: %.4f +- %.4f (nominal), %.2f of these from 1/3' % (m, sd, (1 / 3 - m) / sd))
+    e, y = yr(two); print('  the pair of the first set on the second set, afterwards: P - L %s' % fm(P(F0['peak'], e, y, True, x5) - L(F0['ladder'], e, y, x5)))
+    o, full = T.other_orbits(); eb = np.isin(o['orbit'], ['TESS-EB', 'TESS-10K']); lock = eb & (np.abs(yr(o)[1][:, None] - np.log([1, 2, 3])[None]).min(1) < .01)
+    if not full: T.skip('the 58 systems with orbits not from Gaia and the 27 Gaia orbits with other periods')
+    else:
+        prim, sec = o[(o['set'] == 'primary') & ~lock], o[o['set'] == 'secondary']; X.append(('orbits not from Gaia', box(prim), None)); know = {(r['orbit'], r['name']): r['temperature_known'] for r in S.table('other_orbits_temperature.tsv')}; q = box(prim); kn = np.array([know[r['orbit'], r['name']] == 1 for r in q]); ec = np.isin(q['orbit'], ['TESS-EB', 'TESS-10K']); print('2 the %d systems with orbits not from Gaia, normalised gains' % len(q))
+        for n, k in (('all', kn | True), ('temperature known', kn), ('temperature unknown', ~kn), ('orbits from velocities', ~ec), ('orbits from eclipses', ec), ('published periods', q['spin_from'] != 'this work (TESS)'), ('our periods', q['spin_from'] == 'this work (TESS)')):
+            e, y = yr(q[k]); s0 = S.lnl('smooth', F0['smooth'], e, y); b = B.lnl('branches', BR['branches'], e, y); print('  %-24s n %2d   L - S %s   P - S %s   B - S %s   B - C %s' % (n, k.sum(), fm(S.lnl('ladder', F0['ladder'], e, y) - s0), fm(P(F0['peak'], e, y, True) - s0), fm(b - B.lnl('smooth', BR['smooth'], e, y)), fm(b - B.lnl('constant', BR['constant'], e, y))))
+        q = box(sec); e, y = yr(q); s0 = S.lnl('smooth', F0['smooth'], e, y); print('  secondary list: %d Gaia orbits with periods from other surveys, %d in the box   L - S %s   P - S %s' % (len(sec), len(q), fm(S.lnl('ladder', F0['ladder'], e, y) - s0), fm(P(F0['peak'], e, y, True) - s0)))
+    ke = T.fetched('kepler_eclipsing.tsv')
+    if ke is not None: X.append(('Kepler eclipsing binaries', box(ke), None))
+    g_ = S.table('gaia_photometric.tsv'); g_ = set(g_['source_id'][:307].tolist()); o4 = S.table('fourth_targets.tsv'); w4 = o4['in_window'] == 1; a4, b4 = w4 & (o4['in_zenodo_25397634'] == 1), w4 & np.array([i in g_ for i in o4['source_id'].tolist()]); print('  ratios seen before the checks were set: %d from the table of doi:10.5281/zenodo.25397634, %d from the first 307 stars with periods of Gaia, together %d of the first set' % (a4.sum(), b4.sum(), (a4 | b4).sum()))
+    print('3 the friction model of the second addendum (8 numbers) against the model of the paper (B, 14 numbers) and the smooth curve; computed after all samples had been scored')
+    for n, t, x in X:
+        e, y = yr(t); b, s = B.lnl('branches', BR['branches'], e, y, x), B.lnl('smooth', BR['smooth'], e, y, x); p = P(F3['third'], e, y, x=x); h = np.log(fine(F3['third'], e, y, False)) if x is None else P(None, e, y, x=x, f=lambda v: fine(F3['third'], v, y, False)); print('  %-26s n %4d   P - B %s   P - S %s   on finer grids P - B %s' % (n, len(e), fm(p - b), fm(p - s), fm(h - b)))
+    e, y = yr(main); fr = json.load(open('exploration/fits.json'))['highest both']['q']; print('  main sample, centre left free adds %.2f to ln L of P (9 numbers)' % (P(fr, e, y).sum() - P(F3['third'], e, y).sum()))
+    print('4 counts'); h = S.table('tess_eclipsing.tsv'); sh = np.isin(h['TIC'], (2372579, 336405638, 311062274)); R = h['P_orb_d'] / h['P_rot_d']
+    for n, k in (('TESS eclipses, Hobson-Ritz et al.', ~sh | True), ('  without the three in the main survey match', ~sh), ('  with 0.6 < R < 4', (R > .6) & (R < 4)), ('  with a proxy of at least 0.18', np.abs(h['e_cos_omega']) >= .18)): c = cnt(R[k]); print('  %-46s n %2d   on %2d, between %d, density ratio %.2f' % (n, k.sum(), *c, ratio(c)))
+    z = T.fetched('sb9_survey_periods.tsv')
+    if z is None: T.skip('SB9 orbits with periods of the TESS survey, 4 against 3 of 16')
+    else:
+        for n, k in (('SB9 with periods of the TESS survey', z['R'] > 0), ('  not in the search half', z['in_search_half'] == 0)): c = cnt(z['R'][k]); print('  %-46s n %2d   on %2d, between %d, density ratio %.2f' % (n, k.sum(), *c, ratio(c)))
+    g = S.table('gaia_photometric.tsv'); q = S.table('cut_query.tsv'); lost = np.isin(g['source_id'], q['source_id'][q['received'] == 0]); R = g['P_orb_d'] / g['P_rot_Gaia_d']; early = g['source_id'] % 49 < 6
+    for n, k in (("Gaia's own periods, 3 of 24 parts", early & ~lost), ('  all parts, orbits first received', ~lost), ('  with the missing orbits', lost | True)): c = cnt(R[k]); a = k & np.isfinite(g['P_rot_TESS_d']); print('  %-46s n %4d   on %3d, between %3d, density ratio %.2f   within 10 %% of TESS %d of %d' % (n, k.sum(), *c, ratio(c), (np.abs(g['P_rot_Gaia_d'][a] / g['P_rot_TESS_d'][a] - 1) < .1).sum(), a.sum()))
+    for n, f in (('first', 'fourth_targets.tsv'), ('second', 'fifth_targets.tsv')): t = S.table(f); no, bad = (t['reason'] == 'no light curve').sum(), (t['reason'] == 'light curve unusable').sum(); print('  %-6s set: sought %d, no light curve %d, unusable %d, measured %d, accepted %d, in the box %d; in the table of doi:10.5281/zenodo.25397634 %d' % (n, len(t), no, bad, len(t) - no - bad, (t['accepted'] == 1).sum(), (t['in_window'] == 1).sum(), ((t['in_window'] == 1) & (t['in_zenodo_25397634'] == 1)).sum()))

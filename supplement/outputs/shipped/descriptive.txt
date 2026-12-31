@@ -1,0 +1,11 @@
+main sample 6238 binaries, descriptive box 2137, likelihood box 2067, of these e < 0.60 (Table I) 2042; median error of e in the likelihood box 0.022
+most frequent R in the descriptive box, e 0.18-0.365, 0.365-0.492, 0.492-0.60 (bandwidth 0.04): 1.085 1.641 2.251
+fit to both  centres at e 0.27, 0.42, 0.50: 1.094 1.641 2.239   slopes d ln R/de 0.47 0.55 1.11   equal weights at e 0.354 0.479   logistic width 0.030   scale of the core 0.052
+fit to look  centres at e 0.27, 0.42, 0.50: 1.090 1.641 2.237   slopes d ln R/de 0.22 0.46 0.63   equal weights at e 0.356 0.475   logistic width 0.033   scale of the core 0.037
+fit to aside centres at e 0.27, 0.42, 0.50: 1.097 1.645 2.298   slopes d ln R/de 0.53 0.50 1.75   equal weights at e 0.350 0.482   logistic width 0.033   scale of the core 0.052
+constant time lag, d ln R/de at e 0.27, 0.42, 0.54: 2.37 3.02 3.66
+fitted to look, scored on aside (1021): over the smooth curve +69.3 +- 15.7, over the constant-weight fit +72.0 +- 14.8
+fitted to aside, scored on look (1046): over the smooth curve +58.3 +- 14.9, over the constant-weight fit +66.8 +- 16.2
+recovery by the TESS survey within a parallax of 2.05 mas: e 0.18-0.24 433/1249 = 35 %, e 0.54-0.60 135/242 = 56 %
+in the table doi:10.5281/zenodo.25397634: main sample 1193 of 2067, fourth sample 31 of 354, fifth sample 0 of 251
+skipped, needs fetch_tables.py: nine stars of type A or B among the 58, six at R near 2, of Sec. V

@@ -1,0 +1,17 @@
+# PREREGISTRATION of the fourth sample (internal)
+Written while the light curves were being downloaded and before any rotation period of these stars was measured.
+**Why a fourth sample.** The third one (orbits not from Gaia) was small (58 stars) and by a mistake in its design let in stars of unknown temperature, among them B and A stars of SB9 whose light varies twice an orbit.
+**Sample.** 2,380 Gaia DR4 orbits (velocities) with P_orb 6-20 d, e 0.18-0.62, e error < 0.05, Teff 5000-6900 K, M_G > 2.5, G < 13.3, parallax < 2.05 mas, never matched with the TESS rotation survey (its limit is 500 pc). None was used in any fit, table or plot. Orbits are from Gaia; the spins are new and measured by us, so this tests new stars and another period measurement, not another orbit catalogue.
+**Spins.** code/spin_measure.py with the rule of PREREG.md, unchanged. All stars whose light curves are on disk when the download ends, or at 02:40Z if it has not ended.
+**Score.** supplement/frozen.json (smooth, ladder, peak; fitted to 2,067 stars), normalised likelihoods (supplement/spinladder.py), nothing refitted. Program: code/fourth_test.py.
+**Expected** (20 % wrong periods assumed), for 400 stars: ladder - smooth +15 +- 9 if the friction peak is right, +32 +- 8 if the ladder is right, -44 +- 9 if the smooth curve is right. Peak - smooth +28 +- 10, +12 +- 9, -47 +- 9. Peak - ladder +13 +- 7, -19 +- 5, -4 +- 7. For 250 stars about 0.6 of these numbers, for 600 about 1.5.
+**Demanded.** T1 ladder - smooth >= +8. T2 peak - smooth >= +8. T3 density on the groups over between them >= 1.3. Fewer than 150 accepted stars: undecided. T1 or T2 below 0: that description fails.
+**Which of the two is better:** peak - ladder > +5 speaks for the friction peak, < -5 for the ladder, else open.
+Subsamples (strength of the wave, P_orb) are printed for information and carry no verdict.
+
+## Addendum, 2026-12-27 01:59Z, before any rotation period of the fourth sample was measured
+On the main sample stars placed on the highest instead of the lowest stable spin are described better by lnL +14.7 (2,067 stars, normalised, same number of parameters). Frozen numbers for "highest": supplement/frozen_highest.json (data/frozen_theory.json, "above", fitted before the third sample). Prediction for the fourth sample: highest - lowest > 0. Expected size about +3 for 400 stars, so this can only be a hint.
+
+## Second addendum, before any rotation period of the fourth sample was measured (clock time in PREREG2.sha256)
+On the main sample the friction function with its maximum **fixed at 1/3 of the spin** and stars on the highest stable spin is the best description found (eight numbers, lnL 508.6 against 428.9 of the ladder and 328.6 of the smooth curve). With the position free the profile peaks at 0.334 +- 0.006. 1/3 is the frequency, in the frame of a slowly rotating star, of the Rossby mode l = 3, m = 2 that the tide drives through the Coriolis force (Papaloizou & Savonije 2023). The coincidence was noticed after the fit, so it needs a test on other stars. Frozen numbers: supplement/frozen_third.json. Program: supplement/9_position_in_fourth.py.
+**Demanded in the fourth sample:** T4 third - ladder > 0 (expected about +0.03 per star). T5 the profile of the position y0, all other numbers kept, peaks within 2 sigma of 1/3 and its error is below 0.04; if the peak is more than 3 sigma away the identification with 1/3 fails.

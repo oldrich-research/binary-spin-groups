@@ -1,0 +1,9 @@
+primary sample in the box: 59 systems; left out within 0.01 in ln R of 1, 2 or 3 (eclipse orbits): 1; of the rest orbits from eclipses: 31
+primary, preregistered                       n  58  ladder-smooth  +4.3 +- 3.2 (raw +5.3 +- 3.2)  peak-smooth  +5.8 +- 3.3 (raw +6.9)  on groups 24, between 17, density ratio 1.66
+  orbits from velocities                     n  27  ladder-smooth  -0.6 +- 2.1 (raw +0.0 +- 2.1)  peak-smooth  -0.3 +- 2.2 (raw +0.4)  on groups 7, between 12, density ratio 0.68
+  orbits from eclipses                       n  31  ladder-smooth  +4.9 +- 2.3 (raw +5.2 +- 2.3)  peak-smooth  +6.1 +- 2.3 (raw +6.5)  on groups 17, between 5, density ratio 3.99
+  published spins                            n  18  ladder-smooth  +3.2 +- 1.7 (raw +3.4 +- 1.7)  peak-smooth  +3.2 +- 1.7 (raw +3.4)  on groups 8, between 3, density ratio 3.13
+  spins of this work                         n  40  ladder-smooth  +1.1 +- 2.7 (raw +1.9 +- 2.7)  peak-smooth  +2.6 +- 2.8 (raw +3.5)  on groups 16, between 14, density ratio 1.34
+secondary: Gaia orbits, spins not from TESS  n  20  ladder-smooth  +4.9 +- 1.9 (raw +5.2 +- 1.9)  peak-smooth  +1.8 +- 1.8 (raw +2.2)  on groups 10, between 3, density ratio 3.91
+Kepler eclipsing binaries (seen before)      n  63  ladder-smooth +10.2 +- 3.6 (raw +11.1 +- 3.6)  peak-smooth +11.7 +- 2.9 (raw +12.5)  on groups 34, between 6, density ratio 6.64
+  with P_orb 6-20 d                          n  49  ladder-smooth  +8.9 +- 3.4 (raw +9.6 +- 3.4)  peak-smooth +11.2 +- 2.4 (raw +11.7)  on groups 30, between 2, density ratio 17.59

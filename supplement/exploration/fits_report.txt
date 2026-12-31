@@ -1,0 +1,5 @@
+look   n 1046  ladder-smooth +46.5  peak-smooth +70.2 | heights 1.083 1.631 2.272  passages 0.363 0.477  logistic width 0.034  core width 0.038  core share 0.35  floor 0.20 | B 32.9 y0 0.282 g 0.102 spread 0.93
+aside  n 1021  ladder-smooth +53.5  peak-smooth +94.3 | heights 1.076 1.637 2.250  passages 0.367 0.492  logistic width 0.034  core width 0.047  core share 0.42  floor 0.19 | B 27.7 y0 0.297 g 0.141 spread 1.13
+both   n 2067  ladder-smooth +100.3  peak-smooth +163.0 | heights 1.079 1.634 2.262  passages 0.365 0.484  logistic width 0.034  core width 0.043  core share 0.39  floor 0.20 | B 31.5 y0 0.289 g 0.107 spread 0.94
+fitted to look, scored on aside: ladder-smooth +53.9 +- 15.9  peak-smooth +93.7 +- 15.2  peak-ladder +39.8 +- 11.4
+fitted to aside, scored on look: ladder-smooth +47.1 +- 16.4  peak-smooth +63.6 +- 16.9  peak-ladder +16.6 +- 11.4

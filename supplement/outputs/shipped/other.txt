@@ -1,0 +1,2 @@
+skipped, needs fetch_tables.py: the 58 systems with orbits not from Gaia, +5.3 +- 3.2 and +4.3 +- 3.2 of Sec. V (16 of them rest on SB9 or McQuillan et al. 2014)
+skipped, needs fetch_tables.py: scores of the earlier model on the Kepler eclipsing binaries (not in the paper)

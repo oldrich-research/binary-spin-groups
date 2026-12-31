@@ -1,0 +1,2 @@
+fourth sample: targets 2380, accepted 370, in the box 354; identical to the marks and to the list of accepted binaries; smallest accepted power 0.3500206203
+fifth sample: targets 2040, accepted 271, in the box 251; identical to the marks and to the list of accepted binaries; smallest accepted power 0.3502217528

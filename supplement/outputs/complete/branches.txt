@@ -1,0 +1,10 @@
+branches  both  n 2067  lnL - smooth +146.2  heights 1.094 1.641 2.340  slopes 0.47 0.55 1.11  equal odds at 0.354 0.479 width 0.030
+constant  both  n 2067  lnL - smooth +5.2  heights 1.071 1.635 2.624  slopes 0.00 2.36 2.68  shares 0.20 0.48 0.32
+branches  look  n 1046  lnL - smooth +69.1  heights 1.090 1.641 2.294  slopes 0.22 0.46 0.63  equal odds at 0.356 0.475 width 0.033
+constant  look  n 1046  lnL - smooth +8.6  heights 1.087 1.418 2.287  slopes 0.04 7.24 0.48  shares 0.58 0.34 0.08
+branches  aside n 1021  lnL - smooth +84.6  heights 1.097 1.645 2.464  slopes 0.53 0.50 1.75  equal odds at 0.350 0.482 width 0.033
+constant  aside n 1021  lnL - smooth +4.2  heights 1.056 1.819 1.974  slopes 0.15 2.58 2.09  shares 0.27 0.30 0.43
+fitted to look, scored on aside: branches - smooth +69.3 +- 15.7
+fitted to look, scored on aside: branches - constant +72.0 +- 14.8
+fitted to aside, scored on look: branches - smooth +58.3 +- 14.9
+fitted to aside, scored on look: branches - constant +66.8 +- 16.2

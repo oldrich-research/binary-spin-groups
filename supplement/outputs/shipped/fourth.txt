@@ -1,0 +1,6 @@
+fourth sample                                n 354  ladder-smooth +37.6 +- 8.8 (raw +42.6 +- 8.8)  peak-smooth +44.5 +- 8.6 (raw +48.0)  on groups 186, between 64, density ratio 3.41
+peak - ladder +6.9 +- 7.4
+  power > 0.5                                n 242  ladder-smooth +32.6 +- 7.3 (raw +36.0 +- 7.3)  peak-smooth +37.8 +- 7.1 (raw +40.2)  on groups 134, between 40, density ratio 3.93
+  power 0.35-0.5                             n 112  ladder-smooth  +5.0 +- 4.8 (raw +6.6 +- 4.8)  peak-smooth  +6.7 +- 4.8 (raw +7.9)  on groups 52, between 24, density ratio 2.54
+  P_orb 6-13 d                               n 203  ladder-smooth +20.5 +- 6.2 (raw +24.6 +- 6.2)  peak-smooth +28.6 +- 6.3 (raw +32.9)  on groups 111, between 30, density ratio 4.34
+  P_orb 13-20 d                              n 151  ladder-smooth +17.1 +- 6.2 (raw +18.1 +- 6.2)  peak-smooth +15.8 +- 5.8 (raw +15.1)  on groups 75, between 34, density ratio 2.59

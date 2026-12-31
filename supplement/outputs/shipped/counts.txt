@@ -1,0 +1,4 @@
+skipped, needs fetch_tables.py: Kepler 42 against 6, ratio 8.2 (3.5-24) of Sec. V
+TESS    systems 65   on the groups [14, 4, 0] = 18   between [5, 0] = 5   density ratio 4.22 (95 % 1.51 to 14.54)
+Gaia    systems 2581   on the groups [113, 155, 93] = 361   between [178, 189] = 367   density ratio 1.15 (95 % 0.99 to 1.34)
+Gaia against TESS rotation periods: common stars 1142, within 10 %: 219

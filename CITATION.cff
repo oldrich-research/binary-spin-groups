@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below. Paper, programs and results: CC BY 4.0. Rows of Gaia: CC BY-NC 3.0 IGO, credit ESA, Gaia DPAC; see LICENSE-GAIA.txt."
+title: "How the shares of three groups of binaries with different spin–orbit ratios change with eccentricity"
+type: dataset
+authors:
+  - family-names: "Dvořák"
+    given-names: "Oldřich"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0009-7912-296X"
+abstract: "How fast does a star spin when its orbit is stretched? By our model, about half of the 2,067 close pairs we studied fall into three groups by how often the star turns per orbit, judged by the rhythm of the light. Which group leads changes with how stretched the orbit is. We do not know why."
+keywords:
+  - "binary stars"
+  - "stellar rotation"
+  - "tidal interaction"
+  - "spin-orbit ratio"
+  - "orbital eccentricity"
+  - "Gaia DR4"
+  - "TESS"
+version: "1"
+date-released: "2026-12-31"
+doi: "10.5281/zenodo.25760088"
+url: "https://doi.org/10.5281/zenodo.25760088"
+repository-code: "https://github.com/oldrich-research/binary-spin-groups"
+preferred-citation:
+  type: generic
+  title: "How the shares of three groups of binaries with different spin–orbit ratios change with eccentricity"
+  authors:
+    - family-names: "Dvořák"
+      given-names: "Oldřich"
+  year: 2026
+  month: 12
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25760088"
+  url: "https://doi.org/10.5281/zenodo.25760088"

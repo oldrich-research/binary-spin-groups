@@ -1,0 +1,8 @@
+orbits for which a period was sought 2040, usable light curves 1960, accepted periods 271, in the window 251
+all                                  n 251   branches - smooth +23.2 +- 6.1   branches - constant +15.8 +- 6.4
+P_orb < 13 d                         n 168   branches - smooth +19.7 +- 5.0   branches - constant +9.3 +- 5.6
+P_orb > 13 d                         n  83   branches - smooth +3.4 +- 3.5   branches - constant +6.5 +- 3.1
+light curves fetched after 02:57 UT  n 176   branches - smooth +12.3 +- 5.2   branches - constant +6.1 +- 5.6
+e 0.42-0.62                          n  74   branches - smooth +8.8 +- 3.3   branches - constant -0.1 +- 4.0
+share of group 1 falls by 0.77 +- 0.10 = 7.5 standard errors
+not part of the test: at e 0.42-0.62, stars with R > 2.10: 20 of 74, expected by the frozen model 31.3 +- 4.0

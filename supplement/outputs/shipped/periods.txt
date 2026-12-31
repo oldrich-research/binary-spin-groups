@@ -1,0 +1,2 @@
+skipped, needs fetch_tables.py: comparison with Kepler periods of Sec. II (0.97-1.02, 0.95, 0.18)
+calibration stars measured 147, accepted by the rule 77, within 15 %: 0.92, within 7 %: 0.79, median ratio of all accepted 1.009

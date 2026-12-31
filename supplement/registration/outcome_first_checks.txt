@@ -1,0 +1,16 @@
+sealed stars 1061
+A1 mode e .20-.32                                            1.085  allowed 1.050..1.130  PASS n=417 16-84% 1.080..1.093
+A2 mode e .37-.46                                            1.638  allowed 1.550..1.700  PASS n=239 16-84% 1.625..1.651
+A3 mode e .49-.57                                            2.228  allowed 2.180..2.360  PASS n=98 16-84% 2.193..2.273
+B1 growth on tread 1 (.19-.23 to .29-.33)                    1.079  allowed 0.900..1.120  PASS Hut would give 1.26; modes 1.067 1.152
+B2 growth on tread 2 (.35-.39 to .42-.47)                    1.049  allowed 0.900..1.120  PASS Hut would give 1.25; modes 1.580 1.657
+B3 growth on tread 3 (.47-.51 to .53-.58)                    1.302  allowed 0.900..1.100  FAIL Hut would give 1.26; modes 1.698 2.210
+C1 jump 1->2 at e                                            0.370  allowed 0.335..0.385  PASS +-0.007
+C2 jump 2->3 at e                                            0.504  allowed 0.455..0.510  PASS +-0.008
+D lnL(steps)-lnL(smooth), both fitted on the look half       7.274  allowed 10.000..1000000000.000  FAIL +-14.6
+E friction ratio r from jump 1: 4.93 +- 0.44, from jump 2: 6.76 +- 0.80
+E1 |r1-r2| in sigma                                          2.006  allowed 0.000..2.500  PASS 
+F step 4, e .58-.70, n=61: density in 2.65-3.05 114, beside it 57 per unit ln R
+F1 density ratio step 4 / beside                             2.007  allowed 1.000..99.000  PASS 
+G density on treads / density in gaps, e .18-.60: 2.54 (466 on treads, 215 in gaps)
+passed 9 of 11

@@ -1,0 +1,14 @@
+B 41.5  y0 0.333  g 0.094  spread of ln B 0.97
+group 1 (component 2)  exists e 0.020-0.405, highest spin for e 0.020-0.344  R there 1.00-1.14, middle 1.05  (R at the maximum of the friction 1.20)
+group 2 (component 3)  exists e 0.344-0.519, highest spin for e 0.344-0.480  R there 1.50-1.73, middle 1.65  (R at the maximum of the friction 1.80)
+group 3 (component 4)  exists e 0.480-0.586, highest spin for e 0.480-0.563  R there 2.12-2.33, middle 2.25  (R at the maximum of the friction 2.40)
+group 4 (component 5)  exists e 0.563-0.630, highest spin for e 0.563-0.620  R there 2.73-2.94, middle 2.85  (R at the maximum of the friction 3.00)
+overlap of neighbours:  1/2 e 0.344-0.405  2/3 e 0.480-0.519  3/4 e 0.563-0.586
+de/dlnB of the passages [0.032 0.035 0.034]  logistic width expected (spread of ln B and error 0.022 of e): [0.021 0.022 0.022]
+5000-5200 K      n  112  change of ln B +0.67 +- 0.29  share in the core 0.02  floor 0.17
+5200-5500 K      n  281  change of ln B +0.69 +- 0.14  share in the core 0.34  floor 0.15
+5500-5900 K      n  979  change of ln B +0.00 +- 0.07  share in the core 0.47  floor 0.17
+5900-6900 K      n  695  change of ln B -0.31 +- 0.09  share in the core 0.54  floor 0.21
+P_orb 6-9 d      n  376  change of ln B +0.17 +- 0.12  share in the core 0.70  floor 0.05
+P_orb 9-13 d     n  784  change of ln B -0.15 +- 0.08  share in the core 0.56  floor 0.14
+P_orb 13-20 d    n  907  change of ln B +0.00 +- 0.09  share in the core 0.23  floor 0.30

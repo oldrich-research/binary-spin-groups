@@ -1,0 +1,30 @@
+This notice concerns only the files of supplement/ named below, also inside the release archive supplement.tar.gz.
+The paper, the programs and the results are under CC BY 4.0, see LICENSE.
+
+The text below is that of supplement/LICENSE-GAIA.txt and speaks from there:
+
+Contains data of ESA's mission Gaia, processed by the DPAC, distributed under CC BY-NC 3.0 IGO; credit: ESA, Gaia DPAC. Not for commercial use without ESA's permission.
+
+Licence text: https://creativecommons.org/licenses/by-nc/3.0/igo/
+Terms: https://www.cosmos.esa.int/web/gaia-users/license
+
+These files contain such data and are under that licence:
+  stars.tsv
+  stars_full_precision.tsv
+  main_parents.tsv
+  fourth_targets.tsv
+  fourth_sample.tsv
+  fifth_targets.tsv
+  fifth_sample.tsv
+  gaia_photometric.tsv
+  missed_main.tsv
+  cut_query.tsv
+  no_parallax.tsv
+  gaia_orbits_other_spins.tsv
+  recovery_k2.tsv
+  recovery_kepler_field.tsv
+  calibration.tsv            (positions)
+  tess_sectors.tsv           (identifiers)
+Whatever gaia_queries.py fetches is under it too.
+Changed by the author, December 2026: rows and columns selected, ratios formed, values partly rounded.
+Rotation periods in these files that carry another credit in README.md keep their own licence.

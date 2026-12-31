@@ -1,0 +1,18 @@
+stars 354
+third   - smooth  +45.7 +- 8.7
+third   - ladder  +7.7 +- 6.4
+third   - lowest  +3.3 +- 3.7
+ladder  - smooth  +38.0 +- 9.0
+profile of y0 (others kept): 0.20:-39.1 0.22:-30.2 0.24:-19.9 0.26:-14.3 0.28:-6.8 0.30:-2.6 0.32:+0.0 0.34:-3.5 0.36:-6.7 0.38:-15.6 0.40:-25.4 0.42:-33.6 0.44:-46.4 0.46:-58.0 0.48:-68.5
+maximum on this grid near y0 = 0.32;  1/3 is lower than the maximum by 1.7
+Kepler eclipsing binaries    n  63  ladder-smooth +4.8 +- 3.6  third-smooth +10.8 +- 3.0  third-ladder +6.0 +- 3.0  third-lowest +4.1 +- 1.6
+    maximum on this grid near y0 = 0.35, other numbers kept
+other orbits                 n  58  ladder-smooth +6.1 +- 2.9  third-smooth +9.3 +- 3.1  third-ladder +3.2 +- 2.1  third-lowest +2.4 +- 1.5
+    maximum on this grid near y0 = 0.29, other numbers kept
+Gaia orbits, spins not TESS  n  20  ladder-smooth +2.8 +- 1.7  third-smooth +0.0 +- 1.4  third-ladder -2.8 +- 1.2  third-lowest -0.0 +- 0.8
+    maximum on this grid near y0 = 0.38, other numbers kept
+
+most frequent R in the new stars and in the main sample
+e 0.18-0.34  new stars n 128  R 1.100 +- 0.011   main sample n 702  R 1.085 +- 0.004
+e 0.37-0.47  new stars n 50  R 1.657 +- 0.025   main sample n 244  R 1.638 +- 0.008
+e 0.49-0.60  new stars n 23  R 2.305 +- 0.026   main sample n 123  R 2.255 +- 0.021

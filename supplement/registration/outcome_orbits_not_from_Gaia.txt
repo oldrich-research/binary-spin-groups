@@ -1,0 +1,7 @@
+PRIMARY orbits not from Gaia                   n  58 (outside the window 9, orbit-locked 1) | ladder-smooth +5.3 +- 3.2 | peak-smooth +6.9 +- 3.3 | on rungs 24, in gaps 17, density ratio 1.65
+  published spins                              n  18 (outside the window 2, orbit-locked 0) | ladder-smooth +3.4 +- 1.7 | peak-smooth +3.4 +- 1.7 | on rungs 8, in gaps 3, density ratio 3.13
+  own spins from TESS                          n  40 (outside the window 7, orbit-locked 1) | ladder-smooth +1.9 +- 2.7 | peak-smooth +3.5 +- 2.8 | on rungs 16, in gaps 14, density ratio 1.34
+  orbits from velocities                       n  27 (outside the window 4, orbit-locked 0) | ladder-smooth +0.0 +- 2.1 | peak-smooth +0.4 +- 2.2 | on rungs 7, in gaps 12, density ratio 0.68
+  orbits from eclipses                         n  31 (outside the window 5, orbit-locked 1) | ladder-smooth +5.2 +- 2.3 | peak-smooth +6.5 +- 2.3 | on rungs 17, in gaps 5, density ratio 3.98
+ASAS-SN light-curve fits (apart)               n   7 (outside the window 1, orbit-locked 1) | ladder-smooth +1.1 +- 0.7 | peak-smooth +0.6 +- 0.9 | on rungs 4, in gaps 2, density ratio 2.34
+SECONDARY Gaia orbits, spins not from TESS     n  20 (outside the window 7, orbit-locked 0) | ladder-smooth +5.2 +- 1.9 | peak-smooth +2.2 +- 1.8 | on rungs 10, in gaps 3, density ratio 3.91

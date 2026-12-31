@@ -1,0 +1,32 @@
+1 orbits of the cut query with the cuts in P_orb, error of e and temperature: received 2301, missing 249
+    P_orb_d       median received   11.111 missing   11.619   Kolmogorov-Smirnov p 0.87
+    e             median received    0.137 missing    0.135   Kolmogorov-Smirnov p 0.28
+    G             median received   11.976 missing   12.077   Kolmogorov-Smirnov p 0.17
+    parallax_mas  median received    2.306 missing    2.171   Kolmogorov-Smirnov p 0.19
+    Teff          median received 6029.159 missing 6026.201   Kolmogorov-Smirnov p 0.93
+    dec_deg       median received    5.041 missing  -30.985   Kolmogorov-Smirnov p 2e-22
+    types AstroSpectroSB1 SB1 SB2 received [ 395 1720  173] missing [ 40 192  16]   chi-squared p 0.71
+  missing binaries that pass all cuts of the main sample: 54
+  main sample                                  in the box 2067   over the smooth curve +146.2 +- 20.1   over the constant model +140.9 +- 21.4
+  the missing binaries                         in the box   23   over the smooth curve -0.2 +- 2.6   over the constant model +3.1 +- 2.6
+  main sample and the missing binaries         in the box 2090   over the smooth curve +146.0 +- 20.3   over the constant model +144.0 +- 21.6
+  the same over the constant-weight fit found later (later_fits.json) +115.0 +- 20.0
+2 orbits with the cuts in P_orb, error of e and temperature but no parallax: 2315
+3 in the box: flag "doubled" 844 (of these 833 with a listed sector meeting our criterion), all listed sectors meet it 299
+  not flagged                                  in the box 1223   over the smooth curve +87.9 +- 15.1   over the constant model +85.6 +- 16.1
+    e 0.18-0.30  n 457   shares 0.93 +- 0.02  0.02 +- 0.02  0.04 +- 0.02   in the groups 0.72 +- 0.03
+    e 0.30-0.42  n 374   shares 0.25 +- 0.06  0.75 +- 0.06  0.00 +- 0.01   in the groups 0.44 +- 0.06
+    e 0.42-0.62  n 392   shares 0.00 +- 0.00  0.38 +- 0.05  0.62 +- 0.05   in the groups 0.52 +- 0.05
+  flagged for doubling                         in the box  844   over the smooth curve +58.2 +- 13.3   over the constant model +55.3 +- 14.2
+    e 0.18-0.30  n 306   shares 1.00 +- 0.01  0.00 +- 0.01  0.00 +- 0.00   in the groups 0.63 +- 0.05
+    e 0.30-0.42  n 322   shares 0.65 +- 0.08  0.35 +- 0.08  0.00 +- 0.00   in the groups 0.33 +- 0.07
+    e 0.42-0.62  n 216   shares 0.07 +- 0.06  0.56 +- 0.09  0.37 +- 0.08   in the groups 0.41 +- 0.09
+  all listed probabilities >= 0.80             in the box  299   over the smooth curve -2.1 +- 7.4   over the constant model +1.4 +- 8.8
+    e 0.18-0.30  n 102   shares 1.00 +- 0.06  0.00 +- 0.06  0.00 +- 0.00   in the groups 0.16 +- 0.09
+    e 0.30-0.42  n 136   shares 1.00 +- 0.13  0.00 +- 0.13  0.00 +- 0.00   in the groups 0.11 +- 0.07
+    e 0.42-0.62  n  61   shares 0.43 +- 0.19  0.46 +- 0.19  0.11 +- 0.10   in the groups 0.36 +- 0.14
+  all but these                                in the box 1768   over the smooth curve +148.3 +- 18.7   over the constant model +139.5 +- 19.5
+4 SB9 systems left out: 7, in the box 5
+  orbits not from Gaia                         in the box   58   over the smooth curve +7.2 +- 2.8   over the constant model +0.2 +- 3.6
+  with the SB9 systems left out                in the box   63   over the smooth curve +7.2 +- 3.1   over the constant model -2.0 +- 4.3
+  without a temperature: 22 of 58

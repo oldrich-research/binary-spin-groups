@@ -1,0 +1,25 @@
+1 checks set before the periods of the first set were extracted, 354 in the box
+  L - S  +37.6 +-  8.8   P - S  +44.5 +-  8.6   P - L   +6.9 +-  7.4
+  on the groups 186, between them 64, density ratio 3.41
+  first addendum: highest minus lowest stable spin   +6.8 +-  4.3
+  second addendum: P (enhancement centred at -1/3 of the spin) minus L   +7.7 +-  6.4
+  second addendum: maximum of the profile of that position, parabola through 0.30, 0.32, 0.34: 0.3185 +- 0.0081 (nominal), 1.84 of these from 1/3
+  the pair of the first set on the second set, afterwards: P - L   -8.6 +-  4.8
+skipped, needs fetch_tables.py: the 58 systems with orbits not from Gaia and the 27 Gaia orbits with other periods
+  ratios seen before the checks were set: 31 from the table of doi:10.5281/zenodo.25397634, 28 from the first 307 stars with periods of Gaia, together 56 of the first set
+3 the friction model of the second addendum (8 numbers) against the model of the paper (B, 14 numbers) and the smooth curve; computed after all samples had been scored
+  main sample                n 2067   P - B  +33.9 +- 11.1   P - S +180.0 +- 21.7   on finer grids P - B  +28.6 +- 10.8
+  new stars, first set       n  354   P - B   +5.6 +-  4.6   P - S  +45.7 +-  8.7   on finer grids P - B   +5.6 +-  4.6
+  new stars, second set      n  251   P - B   -1.7 +-  2.7   P - S  +21.5 +-  7.0   on finer grids P - B   -1.1 +-  2.6
+  main sample, centre left free adds 0.34 to ln L of P (9 numbers)
+4 counts
+  TESS eclipses, Hobson-Ritz et al.              n 65   on 18, between 5, density ratio 4.22
+    without the three in the main survey match   n 62   on 16, between 5, density ratio 3.75
+    with 0.6 < R < 4                             n 62   on 18, between 5, density ratio 4.22
+    with a proxy of at least 0.18                n 35   on  6, between 4, density ratio 1.76
+skipped, needs fetch_tables.py: SB9 orbits with periods of the TESS survey, 4 against 3 of 16
+  Gaia's own periods, 3 of 24 parts              n  307   on  47, between  50, density ratio 1.10   within 10 % of TESS 25 of 136
+    all parts, orbits first received             n 2550   on 354, between 362, density ratio 1.15   within 10 % of TESS 213 of 1124
+    with the missing orbits                      n 2581   on 361, between 367, density ratio 1.15   within 10 % of TESS 219 of 1142
+  first  set: sought 2380, no light curve 68, unusable 13, measured 2299, accepted 370, in the box 354; in the table of doi:10.5281/zenodo.25397634 31
+  second set: sought 2040, no light curve 63, unusable 17, measured 1960, accepted 271, in the box 251; in the table of doi:10.5281/zenodo.25397634 0

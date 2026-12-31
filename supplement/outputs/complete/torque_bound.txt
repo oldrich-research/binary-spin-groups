@@ -1,0 +1,3 @@
+fitted centre of the third branch at e = 0.535: R = 2.3275, smallest torque +0.9824 (components up to |j| = 30: +0.9824), smallest s that allows zero 1.37
+fixed R = 2.26, e = 0.535: +0.8702, smallest s 2.58
+along the fitted centre, e = 0.50 to 0.58: +0.196 to +1.925

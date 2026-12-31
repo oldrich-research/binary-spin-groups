@@ -1,0 +1,103 @@
+
+main sample: 2067 stars in the window   branches-smooth +146.2 +- 20.1   branches-constant +140.9 +- 21.4
+  e 0.18-0.24  n 370   shares inside the window 0.977 +- 0.017  0.000 +- 0.004  0.023 +- 0.017   in the groups 0.742 +- 0.038 (before the cut 0.722)
+  e 0.24-0.30  n 393   shares inside the window 0.938 +- 0.028  0.037 +- 0.023  0.025 +- 0.019   in the groups 0.614 +- 0.055 (before the cut 0.566)
+  e 0.30-0.36  n 365   shares inside the window 0.529 +- 0.064  0.471 +- 0.064  0.000 +- 0.004   in the groups 0.386 +- 0.057 (before the cut 0.356)
+  e 0.36-0.42  n 331   shares inside the window 0.283 +- 0.075  0.717 +- 0.076  0.000 +- 0.003   in the groups 0.398 +- 0.063 (before the cut 0.390)
+  e 0.42-0.48  n 269   shares inside the window 0.094 +- 0.036  0.612 +- 0.045  0.294 +- 0.042   in the groups 0.732 +- 0.071 (before the cut 0.731)
+  e 0.48-0.54  n 191   shares inside the window 0.000 +- 0.010  0.337 +- 0.071  0.663 +- 0.071   in the groups 0.540 +- 0.084 (before the cut 0.539)
+  e 0.54-0.60  n 123   shares inside the window 0.000 +- 0.009  0.000 +- 0.004  1.000 +- 0.010   in the groups 0.195 +- 0.075 (before the cut 0.193)
+
+main sample, half look: 1046 stars in the window   branches-smooth +65.6 +- 14.7   branches-constant +68.3 +- 15.6
+  e 0.18-0.30  n 378   shares inside the window 0.974 +- 0.021  0.008 +- 0.016  0.018 +- 0.017   in the groups 0.635 +- 0.046 (before the cut 0.595)
+  e 0.30-0.42  n 361   shares inside the window 0.371 +- 0.073  0.629 +- 0.073  0.000 +- 0.003   in the groups 0.367 +- 0.058 (before the cut 0.346)
+  e 0.42-0.62  n 307   shares inside the window 0.000 +- 0.008  0.377 +- 0.053  0.623 +- 0.053   in the groups 0.498 +- 0.057 (before the cut 0.496)
+
+main sample, half aside: 1021 stars in the window   branches-smooth +80.5 +- 13.7   branches-constant +72.6 +- 14.7
+  e 0.18-0.30  n 385   shares inside the window 0.955 +- 0.022  0.018 +- 0.017  0.027 +- 0.018   in the groups 0.708 +- 0.047 (before the cut 0.670)
+  e 0.30-0.42  n 335   shares inside the window 0.442 +- 0.069  0.558 +- 0.068  0.000 +- 0.004   in the groups 0.388 +- 0.059 (before the cut 0.370)
+  e 0.42-0.62  n 301   shares inside the window 0.000 +- 0.013  0.530 +- 0.065  0.470 +- 0.065   in the groups 0.405 +- 0.061 (before the cut 0.403)
+
+main sample, P_orb 6-9 d: 376 stars in the window   branches-smooth +55.7 +- 8.1   branches-constant +41.3 +- 8.6
+  e 0.18-0.30  n 237   shares inside the window 0.973 +- 0.011  0.027 +- 0.012  0.000 +- 0.004   in the groups 0.985 +- 0.016 (before the cut 0.985)
+  e 0.30-0.42  n 110   shares inside the window 0.323 +- 0.108  0.677 +- 0.108  0.000 +- 0.000   in the groups 0.518 +- 0.111 (before the cut 0.492)
+  e 0.42-0.62  n  29   shares inside the window 0.000 +- 0.007  0.886 +- 0.121  0.114 +- 0.121   in the groups 0.589 +- 0.134 (before the cut 0.589)
+
+main sample, P_orb 9-13 d: 784 stars in the window   branches-smooth +77.9 +- 12.7   branches-constant +63.3 +- 13.5
+  e 0.18-0.30  n 334   shares inside the window 0.971 +- 0.017  0.025 +- 0.016  0.004 +- 0.010   in the groups 0.796 +- 0.044 (before the cut 0.775)
+  e 0.30-0.42  n 274   shares inside the window 0.494 +- 0.053  0.506 +- 0.053  0.000 +- 0.000   in the groups 0.577 +- 0.068 (before the cut 0.555)
+  e 0.42-0.62  n 176   shares inside the window 0.034 +- 0.032  0.400 +- 0.059  0.566 +- 0.061   in the groups 0.628 +- 0.080 (before the cut 0.627)
+
+main sample, P_orb 13-20 d: 907 stars in the window   branches-smooth +12.6 +- 13.1   branches-constant +36.3 +- 14.2
+  e 0.18-0.30  n 192   shares inside the window 0.001 +- 0.309  0.000 +- 0.119  0.999 +- 0.318   in the groups 0.041 +- 0.046 (before the cut 0.034)
+  e 0.30-0.42  n 312   shares inside the window 0.287 +- 0.157  0.713 +- 0.155  0.000 +- 0.060   in the groups 0.173 +- 0.056 (before the cut 0.163)
+  e 0.42-0.62  n 403   shares inside the window 0.000 +- 0.000  0.422 +- 0.064  0.578 +- 0.064   in the groups 0.373 +- 0.052 (before the cut 0.370)
+
+main sample, 5000-5200 K: 112 stars in the window   branches-smooth -4.0 +- 4.6   branches-constant -1.4 +- 4.9
+  e 0.18-0.30  n  46   shares inside the window 0.265 +- 0.225  0.250 +- 0.224  0.485 +- 0.258   in the groups 0.269 +- 0.137 (before the cut 0.208)
+  e 0.30-0.42  n  40   shares inside the window 0.545 +- 0.370  0.455 +- 0.368  0.000 +- 0.101   in the groups 0.151 +- 0.139 (before the cut 0.137)
+  e 0.42-0.62  n  26   shares inside the window 0.045 +- 0.443  0.035 +- 0.420  0.920 +- 0.426   in the groups 0.000 +- 0.069 (before the cut 0.000)
+
+main sample, 5200-5500 K: 281 stars in the window   branches-smooth +18.3 +- 7.5   branches-constant +15.0 +- 7.0
+  e 0.18-0.30  n  90   shares inside the window 1.000 +- 0.009  0.000 +- 0.009  0.000 +- 0.000   in the groups 0.623 +- 0.084 (before the cut 0.572)
+  e 0.30-0.42  n 111   shares inside the window 0.583 +- 0.224  0.417 +- 0.224  0.000 +- 0.000   in the groups 0.230 +- 0.101 (before the cut 0.215)
+  e 0.42-0.62  n  80   shares inside the window 0.000 +- 0.020  0.789 +- 0.134  0.211 +- 0.132   in the groups 0.360 +- 0.109 (before the cut 0.357)
+
+main sample, 5500-5900 K: 979 stars in the window   branches-smooth +95.7 +- 13.2   branches-constant +99.2 +- 14.5
+  e 0.18-0.30  n 399   shares inside the window 0.952 +- 0.023  0.011 +- 0.015  0.037 +- 0.020   in the groups 0.664 +- 0.044 (before the cut 0.619)
+  e 0.30-0.42  n 317   shares inside the window 0.466 +- 0.063  0.534 +- 0.063  0.000 +- 0.012   in the groups 0.447 +- 0.061 (before the cut 0.425)
+  e 0.42-0.62  n 263   shares inside the window 0.035 +- 0.032  0.478 +- 0.050  0.487 +- 0.050   in the groups 0.621 +- 0.075 (before the cut 0.619)
+
+main sample, 5900-6900 K: 695 stars in the window   branches-smooth +36.1 +- 12.2   branches-constant +28.1 +- 13.1
+  e 0.18-0.30  n 228   shares inside the window 0.995 +- 0.015  0.005 +- 0.013  0.000 +- 0.007   in the groups 0.782 +- 0.039 (before the cut 0.783)
+  e 0.30-0.42  n 228   shares inside the window 0.260 +- 0.092  0.740 +- 0.092  0.000 +- 0.004   in the groups 0.428 +- 0.079 (before the cut 0.411)
+  e 0.42-0.62  n 239   shares inside the window 0.000 +- 0.001  0.284 +- 0.067  0.716 +- 0.067   in the groups 0.458 +- 0.066 (before the cut 0.457)
+
+Kepler eclipsing binaries: 63 stars in the window   branches-smooth +7.4 +- 3.0   branches-constant +11.0 +- 3.1
+  e 0.18-0.30  n  28   shares inside the window 0.968 +- 0.042  0.000 +- 0.000  0.032 +- 0.042   in the groups 0.896 +- 0.085 (before the cut 0.896)
+  e 0.30-0.42  n  18   shares inside the window 0.000 +- 0.205  1.000 +- 0.209  0.000 +- 0.000   in the groups 0.289 +- 0.186 (before the cut 0.275)
+  e 0.42-0.62  n  17   shares inside the window 0.000 +- 0.000  0.354 +- 0.189  0.646 +- 0.189   in the groups 0.673 +- 0.218 (before the cut 0.671)
+
+other orbits: 58 stars in the window   branches-smooth +7.2 +- 2.8   branches-constant +0.2 +- 3.6
+  e 0.18-0.30  n  26   shares inside the window 1.000 +- 0.063  0.000 +- 0.054  0.000 +- 0.040   in the groups 0.427 +- 0.124 (before the cut 0.428)
+  e 0.30-0.42  n  18   shares inside the window 0.183 +- 0.149  0.804 +- 0.162  0.013 +- 0.072   in the groups 0.623 +- 0.166 (before the cut 0.615)
+  e 0.42-0.62  n  14   shares inside the window 0.000 +- 0.323  1.000 +- 0.343  0.000 +- 0.000   in the groups 0.151 +- 0.160 (before the cut 0.151)
+
+Gaia orbits, spins not from TESS: 20 stars in the window   branches-smooth +1.2 +- 1.1   branches-constant +0.5 +- 2.3
+  e 0.18-0.30  n   8   shares inside the window 0.438 +- 0.309  0.000 +- 0.000  0.562 +- 0.309   in the groups 0.627 +- 0.293 (before the cut 0.528)
+  e 0.30-0.42  n  10   shares inside the window 1.000 +- 0.415  0.000 +- 0.415  0.000 +- 0.000   in the groups 0.047 +- 0.255 (before the cut 0.042)
+  e 0.42-0.62  n   2   shares inside the window nan +- nan  nan +- nan  nan +- nan   in the groups nan +- nan (before the cut nan)
+
+new stars: 354 stars in the window   branches-smooth +40.1 +- 8.1   branches-constant +43.9 +- 8.4
+  e 0.18-0.30  n 156   shares inside the window 0.935 +- 0.029  0.065 +- 0.028  0.000 +- 0.012   in the groups 0.815 +- 0.048 (before the cut 0.815)
+  e 0.30-0.42  n  99   shares inside the window 0.160 +- 0.079  0.837 +- 0.086  0.003 +- 0.036   in the groups 0.573 +- 0.100 (before the cut 0.563)
+  e 0.42-0.62  n  99   shares inside the window 0.000 +- 0.002  0.336 +- 0.075  0.664 +- 0.075   in the groups 0.689 +- 0.102 (before the cut 0.687)
+
+new stars, P_orb < 13 d: 203 stars in the window   branches-smooth +21.4 +- 6.1   branches-constant +22.0 +- 6.6
+  e 0.18-0.30  n 126   shares inside the window 0.962 +- 0.025  0.035 +- 0.024  0.003 +- 0.011   in the groups 0.901 +- 0.054 (before the cut 0.885)
+  e 0.30-0.42  n  51   shares inside the window 0.034 +- 0.096  0.966 +- 0.107  0.000 +- 0.059   in the groups 0.411 +- 0.131 (before the cut 0.392)
+  e 0.42-0.62  n  26   shares inside the window 0.000 +- 0.000  0.378 +- 0.153  0.622 +- 0.153   in the groups 0.710 +- 0.210 (before the cut 0.707)
+
+new stars, second set: 251 stars in the window   branches-smooth +23.2 +- 6.1   branches-constant +15.8 +- 6.4
+  e 0.18-0.30  n 102   shares inside the window 0.816 +- 0.069  0.097 +- 0.058  0.087 +- 0.062   in the groups 0.614 +- 0.091 (before the cut 0.557)
+  e 0.30-0.42  n  75   shares inside the window 0.434 +- 0.135  0.566 +- 0.135  0.000 +- 0.000   in the groups 0.439 +- 0.130 (before the cut 0.427)
+  e 0.42-0.62  n  74   shares inside the window 0.045 +- 0.085  0.690 +- 0.166  0.265 +- 0.152   in the groups 0.358 +- 0.131 (before the cut 0.357)
+
+new stars, second set, P_orb < 13 d: 168 stars in the window   branches-smooth +19.7 +- 5.0   branches-constant +9.3 +- 5.6
+  e 0.18-0.30  n  83   shares inside the window 0.940 +- 0.047  0.029 +- 0.035  0.030 +- 0.035   in the groups 0.664 +- 0.100 (before the cut 0.602)
+  e 0.30-0.42  n  50   shares inside the window 0.213 +- 0.198  0.787 +- 0.198  0.000 +- 0.000   in the groups 0.315 +- 0.144 (before the cut 0.296)
+  e 0.42-0.62  n  35   shares inside the window 0.000 +- 0.091  1.000 +- 0.118  0.000 +- 0.079   in the groups 0.288 +- 0.135 (before the cut 0.287)
+
+new stars, second set, P_orb > 13 d: 83 stars in the window   branches-smooth +3.4 +- 3.5   branches-constant +6.5 +- 3.1
+  e 0.18-0.30  n  19   shares inside the window 0.000 +- 0.000  0.636 +- 0.276  0.364 +- 0.276   in the groups 0.484 +- 0.195 (before the cut 0.484)
+  e 0.30-0.42  n  25   shares inside the window 0.578 +- 0.196  0.422 +- 0.196  0.000 +- 0.000   in the groups 0.474 +- 0.145 (before the cut 0.474)
+  e 0.42-0.62  n  39   shares inside the window 0.150 +- 0.104  0.410 +- 0.159  0.440 +- 0.154   in the groups 0.622 +- 0.195 (before the cut 0.619)
+
+new stars, second set, light curves fetched after the model was fixed: 176 stars in the window   branches-smooth +12.3 +- 5.2   branches-constant +6.1 +- 5.6
+  e 0.18-0.30  n  72   shares inside the window 0.908 +- 0.079  0.040 +- 0.057  0.052 +- 0.067   in the groups 0.479 +- 0.118 (before the cut 0.423)
+  e 0.30-0.42  n  52   shares inside the window 0.396 +- 0.185  0.604 +- 0.185  0.000 +- 0.000   in the groups 0.406 +- 0.148 (before the cut 0.394)
+  e 0.42-0.62  n  52   shares inside the window 0.150 +- 0.115  0.524 +- 0.165  0.326 +- 0.160   in the groups 0.468 +- 0.163 (before the cut 0.466)
+
+main sample, whole window: narrow groups 0.536, floor 0.184 of the stars inside the window (before the cut 0.508, 0.174)
+
+stars with 0.18 <= e < 0.60 and 0.7 < R < 3.5: 2137; on the group that is most frequent at their e: 420 + 189 + 71 = 680 (31.8 %)

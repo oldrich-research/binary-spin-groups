@@ -1,0 +1,4 @@
+Text, programs and results of the author (Oldřich Dvořák): Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Files listed in LICENSE-GAIA.txt: CC BY-NC 3.0 IGO, credit ESA, Gaia DPAC; not for commercial use without ESA's permission.
+other_orbits.tsv, tess_eclipsing.tsv, tess_periods_kepler_field.tsv, sb9_left_out.tsv and sb9_survey_periods.tsv (periods): taken from public-domain and CC BY 4.0 sources named in README.md; credit them.
+Files that fetch_tables.py writes into input/: the terms of their owners; do not pass them on under a licence of this supplement.
